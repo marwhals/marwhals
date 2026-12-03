@@ -26,11 +26,11 @@ This is a personal account for holding code and notes which are either useful, i
 ## Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [NLKNguyen/awesome-language-engineering](https://github.com/NLKNguyen/awesome-language-engineering)<br>
-2. ⭐ Starred [facebookresearch/TensorComprehensions](https://github.com/facebookresearch/TensorComprehensions)<br>
-3. ⭐ Starred [mdenet/awesome-mde](https://github.com/mdenet/awesome-mde)<br>
-4. ⭐ Starred [awelist/awesome-physics](https://github.com/awelist/awesome-physics)<br>
-5. ⭐ Starred [wbierbower/awesome-physics](https://github.com/wbierbower/awesome-physics)<br>
+1. ⭐ Starred [awelist/awesome-quantum-computing](https://github.com/awelist/awesome-quantum-computing)<br>
+2. ⭐ Starred [NLKNguyen/awesome-language-engineering](https://github.com/NLKNguyen/awesome-language-engineering)<br>
+3. ⭐ Starred [facebookresearch/TensorComprehensions](https://github.com/facebookresearch/TensorComprehensions)<br>
+4. ⭐ Starred [mdenet/awesome-mde](https://github.com/mdenet/awesome-mde)<br>
+5. ⭐ Starred [awelist/awesome-physics](https://github.com/awelist/awesome-physics)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </div>
