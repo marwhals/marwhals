@@ -26,11 +26,11 @@ This is a personal account for holding code and notes which are either useful, i
 ## Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [KeYProject/key](https://github.com/KeYProject/key)<br>
-2. ⭐ Starred [epfl-lara/stainless](https://github.com/epfl-lara/stainless)<br>
-3. ⭐ Starred [matter-js/matter.js](https://github.com/matter-js/matter.js)<br>
-4. ⭐ Starred [leanprover/cslib](https://github.com/leanprover/cslib)<br>
-5. ⭐ Starred [astral-sh/uv](https://github.com/astral-sh/uv)<br>
+1. ⭐ Starred [ApurvaMisra/system_one_model_course](https://github.com/ApurvaMisra/system_one_model_course)<br>
+2. ⭐ Starred [KeYProject/key](https://github.com/KeYProject/key)<br>
+3. ⭐ Starred [epfl-lara/stainless](https://github.com/epfl-lara/stainless)<br>
+4. ⭐ Starred [matter-js/matter.js](https://github.com/matter-js/matter.js)<br>
+5. ⭐ Starred [leanprover/cslib](https://github.com/leanprover/cslib)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </div>
