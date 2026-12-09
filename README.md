@@ -26,11 +26,11 @@ This is a personal account for holding code and notes which are either useful, i
 ## Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [astral-sh/uv](https://github.com/astral-sh/uv)<br>
-2. ⭐ Starred [BruceTraining/MCP-Oreilly-1](https://github.com/BruceTraining/MCP-Oreilly-1)<br>
-3. ⭐ Starred [awelist/awesome-cybersecurity](https://github.com/awelist/awesome-cybersecurity)<br>
-4. ⭐ Starred [awelist/awesome-threat-intelligence](https://github.com/awelist/awesome-threat-intelligence)<br>
-5. ⬆️ Pushed undefined commit(s) to [marwhals/system-design-notes](https://github.com/marwhals/system-design-notes)<br>
+1. ⭐ Starred [KeYProject/key](https://github.com/KeYProject/key)<br>
+2. ⭐ Starred [epfl-lara/stainless](https://github.com/epfl-lara/stainless)<br>
+3. ⭐ Starred [matter-js/matter.js](https://github.com/matter-js/matter.js)<br>
+4. ⭐ Starred [leanprover/cslib](https://github.com/leanprover/cslib)<br>
+5. ⭐ Starred [astral-sh/uv](https://github.com/astral-sh/uv)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </div>
