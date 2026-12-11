@@ -26,11 +26,11 @@ This is a personal account for holding code and notes which are either useful, i
 ## Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [Jev-Engineering/cookbook](https://github.com/Jev-Engineering/cookbook)<br>
-2. ⭐ Starred [ticofab/scala-jev-sdk](https://github.com/ticofab/scala-jev-sdk)<br>
-3. ⭐ Starred [MrJev/awesome-jev](https://github.com/MrJev/awesome-jev)<br>
-4. ⭐ Starred [Promethe-us/awesome-jev](https://github.com/Promethe-us/awesome-jev)<br>
-5. ⭐ Starred [ApurvaMisra/system_one_model_course](https://github.com/ApurvaMisra/system_one_model_course)<br>
+1. ⬆️ Pushed undefined commit(s) to [marwhals/kubernetes-notes](https://github.com/marwhals/kubernetes-notes)<br>
+2. ⭐ Starred [Jev-Engineering/cookbook](https://github.com/Jev-Engineering/cookbook)<br>
+3. ⭐ Starred [ticofab/scala-jev-sdk](https://github.com/ticofab/scala-jev-sdk)<br>
+4. ⭐ Starred [MrJev/awesome-jev](https://github.com/MrJev/awesome-jev)<br>
+5. ⭐ Starred [Promethe-us/awesome-jev](https://github.com/Promethe-us/awesome-jev)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </div>
