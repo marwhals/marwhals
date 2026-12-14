@@ -26,11 +26,11 @@ This is a personal account for holding code and notes which are either useful, i
 ## Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [kelvins/awesome-dataops](https://github.com/kelvins/awesome-dataops)<br>
-2. ⭐ Starred [apache/arrow](https://github.com/apache/arrow)<br>
-3. ⭐ Starred [apache/parquet-format](https://github.com/apache/parquet-format)<br>
-4. ⭐ Starred [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector)<br>
-5. ⬆️ Pushed undefined commit(s) to [marwhals/kubernetes-notes](https://github.com/marwhals/kubernetes-notes)<br>
+1. ⭐ Starred [lakshmanok/generative-ai-design-patterns](https://github.com/lakshmanok/generative-ai-design-patterns)<br>
+2. ⭐ Starred [kelvins/awesome-dataops](https://github.com/kelvins/awesome-dataops)<br>
+3. ⭐ Starred [apache/arrow](https://github.com/apache/arrow)<br>
+4. ⭐ Starred [apache/parquet-format](https://github.com/apache/parquet-format)<br>
+5. ⭐ Starred [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </div>
