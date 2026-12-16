@@ -26,11 +26,11 @@ This is a personal account for holding code and notes which are either useful, i
 ## Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [lakshmanok/generative-ai-design-patterns](https://github.com/lakshmanok/generative-ai-design-patterns)<br>
-2. ⭐ Starred [kelvins/awesome-dataops](https://github.com/kelvins/awesome-dataops)<br>
-3. ⭐ Starred [apache/arrow](https://github.com/apache/arrow)<br>
-4. ⭐ Starred [apache/parquet-format](https://github.com/apache/parquet-format)<br>
-5. ⭐ Starred [modelcontextprotocol/inspector](https://github.com/modelcontextprotocol/inspector)<br>
+1. ⭐ Starred [weeeBox/awesome-psychology](https://github.com/weeeBox/awesome-psychology)<br>
+2. ⭐ Starred [abi-aryan/awesome-cogsci](https://github.com/abi-aryan/awesome-cogsci)<br>
+3. ⭐ Starred [lakshmanok/generative-ai-design-patterns](https://github.com/lakshmanok/generative-ai-design-patterns)<br>
+4. ⭐ Starred [kelvins/awesome-dataops](https://github.com/kelvins/awesome-dataops)<br>
+5. ⭐ Starred [apache/arrow](https://github.com/apache/arrow)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </div>
