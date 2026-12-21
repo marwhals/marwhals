@@ -26,11 +26,11 @@ This is a personal account for holding code and notes which are either useful, i
 ## Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [deepjavalibrary/djl](https://github.com/deepjavalibrary/djl)<br>
-2. ⭐ Starred [weeeBox/awesome-psychology](https://github.com/weeeBox/awesome-psychology)<br>
-3. ⭐ Starred [abi-aryan/awesome-cogsci](https://github.com/abi-aryan/awesome-cogsci)<br>
-4. ⭐ Starred [lakshmanok/generative-ai-design-patterns](https://github.com/lakshmanok/generative-ai-design-patterns)<br>
-5. ⭐ Starred [kelvins/awesome-dataops](https://github.com/kelvins/awesome-dataops)<br>
+1. ⭐ Starred [KrishMunot/awesome-startup](https://github.com/KrishMunot/awesome-startup)<br>
+2. ⭐ Starred [Petrichor-Projects/awesome-strategy-skills](https://github.com/Petrichor-Projects/awesome-strategy-skills)<br>
+3. ⭐ Starred [sbarkalov/awesome-analysis](https://github.com/sbarkalov/awesome-analysis)<br>
+4. ⭐ Starred [deepjavalibrary/djl](https://github.com/deepjavalibrary/djl)<br>
+5. ⭐ Starred [weeeBox/awesome-psychology](https://github.com/weeeBox/awesome-psychology)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </div>
