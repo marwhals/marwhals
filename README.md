@@ -26,11 +26,11 @@ This is a personal account for holding code and notes which are either useful, i
 ## Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [joke2k/faker](https://github.com/joke2k/faker)<br>
-2. ⭐ Starred [huggingface/smollm](https://github.com/huggingface/smollm)<br>
-3. ⭐ Starred [KrishMunot/awesome-startup](https://github.com/KrishMunot/awesome-startup)<br>
-4. ⭐ Starred [Petrichor-Projects/awesome-strategy-skills](https://github.com/Petrichor-Projects/awesome-strategy-skills)<br>
-5. ⭐ Starred [sbarkalov/awesome-analysis](https://github.com/sbarkalov/awesome-analysis)<br>
+1. ⭐ Starred [bufbuild/protovalidate](https://github.com/bufbuild/protovalidate)<br>
+2. ⭐ Starred [joke2k/faker](https://github.com/joke2k/faker)<br>
+3. ⭐ Starred [huggingface/smollm](https://github.com/huggingface/smollm)<br>
+4. ⭐ Starred [KrishMunot/awesome-startup](https://github.com/KrishMunot/awesome-startup)<br>
+5. ⭐ Starred [Petrichor-Projects/awesome-strategy-skills](https://github.com/Petrichor-Projects/awesome-strategy-skills)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </div>
