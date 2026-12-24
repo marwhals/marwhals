@@ -26,11 +26,11 @@ This is a personal account for holding code and notes which are either useful, i
 ## Recent GitHub Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [structurizr/structurizr](https://github.com/structurizr/structurizr)<br>
-2. ⭐ Starred [OpenLineage/OpenLineage](https://github.com/OpenLineage/OpenLineage)<br>
-3. ⭐ Starred [bufbuild/protovalidate](https://github.com/bufbuild/protovalidate)<br>
-4. ⭐ Starred [joke2k/faker](https://github.com/joke2k/faker)<br>
-5. ⭐ Starred [huggingface/smollm](https://github.com/huggingface/smollm)<br>
+1. ⭐ Starred [TweetyProjectTeam/TweetyProject](https://github.com/TweetyProjectTeam/TweetyProject)<br>
+2. ⭐ Starred [structurizr/structurizr](https://github.com/structurizr/structurizr)<br>
+3. ⭐ Starred [OpenLineage/OpenLineage](https://github.com/OpenLineage/OpenLineage)<br>
+4. ⭐ Starred [bufbuild/protovalidate](https://github.com/bufbuild/protovalidate)<br>
+5. ⭐ Starred [joke2k/faker](https://github.com/joke2k/faker)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </div>
